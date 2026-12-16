@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aqueenix.github.io/test-landserve-developer/sitemap.xml
